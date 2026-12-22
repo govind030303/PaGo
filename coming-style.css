@@ -1,0 +1,198 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  background-image: url(./images/bg.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  /* backdrop-filter: blur(2px); */
+}
+header {
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 40px;
+}
+.heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.logo-pago {
+  font-family: "Dancing Script", cursive;
+  font-size: 70px;
+}
+.logo {
+  font-size: 40px;
+  color: pink;
+}
+.home {
+  font-family: "Dancing Script", cursive;
+  font-size: 40px;
+}
+.line {
+  flex-grow: 1;
+  height: 3px;
+  background-color: white;
+}
+main {
+  flex: 1;
+  display: flex;
+  color: white;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-left: 90px;
+  align-items: center;
+  text-align: center;
+  gap: 50px;
+}
+
+.container h1 {
+  font-size: 70px;
+  font-family: "Caveat", cursive;
+  line-height: 1.2;
+  font-weight: 700;
+  /* margin-bottom: 20px; */
+}
+.pink {
+  color: rgb(218, 16, 184);
+}
+.light-pink {
+  color: rgb(255, 182, 255);
+}
+.purple {
+  color: rgb(149, 58, 219);
+}
+
+.tagline-nav {
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.tagline-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.92);
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  font-size: clamp(1rem, 2.2vw, 1.35rem);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+.tagline-list li {
+  display: flex;
+  align-items: center;
+}
+
+.tagline-list li + li::before {
+  content: "•";
+  margin: 0 0.65em;
+  opacity: 0.85;
+  font-size: 0.8em;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.coming-soon {
+  border: 2px solid pink;
+  padding: 15px 55px;
+  border-radius: 80px;
+  box-shadow: 0 0 20px pink;
+  backdrop-filter: blur(4px);
+}
+
+.coming-soon p {
+  padding: 0px 10px;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: 5px;
+  text-shadow:
+    0 0 5px pink,
+    0 0 10px deeppink,
+    0 0 20px magenta;
+}
+
+.box-line {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+}
+/* .rays {
+  width: 60px;
+  height: auto;
+  flex-shrink: 0;
+  stroke: rgb(230, 179, 222);
+  stroke-width: 3;
+  stroke-linecap: round;
+  filter: drop-shadow(0 0 20px hotpink);
+} */
+
+/* .rays {
+  width: 40px;
+  height: auto;
+  flex-shrink: 0;
+  stroke: #fff0fa;
+  stroke-width: 3.2;
+  stroke-linecap: round;
+  filter: drop-shadow(0 0 4px #ff1493) drop-shadow(0 0 14px #ff00ff);
+} */
+
+.rays {
+  width: 70px;
+  height: auto;
+  flex-shrink: 0;
+  padding: 10px; /* extra room so outer blur doesn't clip */
+  stroke: #ffffff;
+  stroke-width: 3.2;
+  stroke-linecap: round;
+  filter: drop-shadow(0 0 3px #ff85d0) drop-shadow(0 0 9px #ff1493)
+    drop-shadow(0 0 20px rgba(255, 0, 200, 0.9));
+}
+
+.rays-right {
+  transform: scaleX(-1);
+}
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* text-align: center; */
+  padding-bottom: 20px;
+  font-size: 30px;
+  gap: 10px;
+}
+
+footer p {
+  color: rgb(218, 16, 184); 
+}
+
+.footer-heart {
+  color: red;
+}
